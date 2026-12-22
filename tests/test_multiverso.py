@@ -15,7 +15,8 @@ class TestMultiverso(unittest.TestCase):
         universos.update({
             "Tierra-616": ["Iron Man", "Thor", "Hulk"],
             "Tierra-838": ["Doctor Strange", "Capitana Marvel"],
-            "Tierra-199999": ["Spider-Man", "Ant-Man"]
+            "Tierra-199999": ["Spider-Man", "Ant-Man"],
+            "Tierra-Asgard": ["Thor", "Loki", "Heimdall"]
         })
 
     def test_contar_heroes(self):
@@ -47,7 +48,11 @@ class TestMultiverso(unittest.TestCase):
         self.assertEqual(
             obtener_heroes("Tierra-999"), []
         )
-
+     
+    def test_universo_asgard(self):
+        self.assertEqual(
+            contar_heroes("Tierra-Asgard"), 3
+        )
 
 if __name__ == "__main__":
     unittest.main()
