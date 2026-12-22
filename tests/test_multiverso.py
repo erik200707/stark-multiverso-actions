@@ -47,7 +47,11 @@ class TestMultiverso(unittest.TestCase):
         self.assertEqual(
             obtener_heroes("Tierra-999"), []
         )
-
+     
+    def test_universo_asgard(self):
+        self.assertEqual(
+            contar_heroes("Tierra-Asgard"), 3
+        )
 
 if __name__ == "__main__":
     unittest.main()
