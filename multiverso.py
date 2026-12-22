@@ -35,6 +35,22 @@ def existe_heroe(universo, heroe):
     """Comprueba si un héroe existe en un universo."""
     return heroe in obtener_heroes(universo)
 
+def transferir_heroe(origen, destino, heroe):
+    if origen not in universos or destino not in universos:
+        return False
+
+    if origen == destino:
+        return False
+
+    if not existe_heroe(origen, heroe):
+        return False
+
+    if existe_heroe(destino, heroe):
+        return False
+
+    agregar_heroe(destino, heroe)
+    universos[origen].remove(heroe)
+    return True
 
 if __name__ == "__main__":
     print("=== SISTEMA STARK MULTIVERSO ===")
