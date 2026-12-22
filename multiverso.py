@@ -4,9 +4,9 @@
 universos = {
     "Tierra-616": ["Iron Man", "Thor", "Hulk"],
     "Tierra-838": ["Doctor Strange", "Capitana Marvel"],
-    "Tierra-199999": ["Spider-Man", "Ant-Man"]
+    "Tierra-199999": ["Spider-Man", "Ant-Man"],
+    "Tierra-120703": ["Spider-Man", "Gwen Stacy"]
 }
-
 
 def obtener_heroes(universo):
     """Devuelve los héroes de un universo."""
